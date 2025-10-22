@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    text { font: 48px system-ui, -apple-system, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji, Apple Color Emoji, sans-serif; }
+  </style>
+  <rect width="64" height="64" fill="transparent"/>
+  <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle">📚</text>
+  <desc>BookshelfAI favicon using a book emoji</desc>
+  <title>BookshelfAI</title>
+  <!-- Transparent background so it looks good in light/dark tabs -->
+</svg>

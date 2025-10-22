@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/*.js": {
+      "runtime": "@vercel/node@3.0.0",
+      "maxDuration": 60
+    }
+  },
+  "routes": [
+    { "src": "/favicon.ico", "dest": "/favicon.svg" },
+    { "handle": "filesystem" },
+    { "src": "/.*", "dest": "/index.html" }
+  ]
+}
